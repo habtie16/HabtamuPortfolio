@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Habtamu | Personal Portfolio</title>
+
+    <!-- Bootstrap 5 (CSS framework) and Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+    <style>
+        /* Small custom touches on top of Bootstrap */
+        html { scroll-behavior: smooth; scroll-padding-top: 70px; }
+        body { background-color: #f4f6f9; }
+
+        .hero {
+            background: linear-gradient(135deg, #1a252f, #2c3e50);
+            color: #fff;
+            padding: 8rem 0 5rem;
+        }
+        .hero .subtitle { color: #7fc3f0; }
+
+        .profile-img {
+            width: 170px;
+            height: 170px;
+            object-fit: cover;
+            border: 4px solid #0d6efd;
+        }
+
+        .section-title {
+            color: #2c3e50;
+            font-weight: 700;
+            display: inline-block;
+            border-bottom: 3px solid #0d6efd;
+            padding-bottom: .4rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .hover-lift { transition: transform .2s, box-shadow .2s; }
+        .hover-lift:hover { transform: translateY(-4px); box-shadow: 0 .75rem 1.5rem rgba(0, 0, 0, .12) !important; }
+
+        .edu-card { border-left: 5px solid #0d6efd; }
+        .edu-card h3 { color: #2c3e50; }
+        .edu-card h4 {
+            font-size: .8rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: #0d6efd;
+            margin-top: 1.2rem;
+        }
+
+        .project-card { border-left: 5px solid #0d6efd; }
+        .project-card h3 { color: #2c3e50; }
+        .project-card h4 {
+            font-size: .8rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: #0d6efd;
+            margin-top: 1.2rem;
+        }
+
+        #contact .card { background: #0a1120; }
+    </style>
+</head>
+<body data-bs-spy="scroll" data-bs-target="#mainNav" data-bs-offset="80" tabindex="0">
+
+    <!-- ===== Navigation ===== -->
+    <nav id="mainNav" class="navbar navbar-expand-md navbar-dark bg-dark fixed-top shadow">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#home">Habtamu</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navLinks"
+                    aria-controls="navLinks" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navLinks">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ===== Hero ===== -->
+    <header id="home" class="hero text-center">
+        <div class="container">
+            <h1 class="display-4 fw-bold">Habtamu Gizachew</h1>
+            <p class="lead subtitle fw-semibold">Developer &amp; System Designer</p>
+            <div class="mt-4 d-flex flex-wrap justify-content-center gap-2">
+                <a href="#projects" class="btn btn-primary btn-lg"><i class="bi bi-folder2-open me-1"></i> View Projects</a>
+                <a href="#contact" class="btn btn-outline-light btn-lg"><i class="bi bi-envelope me-1"></i> Contact Me</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="container my-5">
+
+        <!-- ===== About ===== -->
+        <section id="about" class="card border-0 shadow-sm mb-4 hover-lift">
+            <div class="card-body p-4 p-md-5">
+                <h2 class="section-title">About Me</h2>
+                <div class="row align-items-center g-4">
+                    <div class="col-md-3 text-center">
+                        <img src="profile.jpg" alt="Photo of Habtamu" class="profile-img rounded-circle shadow">
+                    </div>
+                    <div class="col-md-9">
+                        <p class="mb-3">Welcome to my personal portfolio! I focus on building efficient applications, database systems, and practical software solutions.</p>
+                        <div class="d-flex flex-wrap gap-2">
+                            <a class="btn btn-dark" href="cv.pdf" target="_blank" rel="noopener"><i class="bi bi-file-earmark-person me-1"></i> View CV</a>
+                            <a class="btn btn-outline-dark" href="cv.pdf" download="Habtamu-CV.pdf"><i class="bi bi-download me-1"></i> Download CV</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== Education ===== -->
+        <section id="education" class="card border-0 shadow-sm mb-4">
+            <div class="card-body p-4 p-md-5">
+                <h2 class="section-title">Education</h2>
+                <div class="card edu-card hover-lift">
+                    <div class="card-body">
+                        <div class="d-flex flex-wrap justify-content-between align-items-start gap-2">
+                            <div>
+                                <h3 class="h4 mb-1"><i class="bi bi-mortarboard-fill text-primary me-2"></i>Wollo University</h3>
+                                <p class="fw-semibold mb-1">Kombolcha Institute of Technology (KIoT)</p>
+                                <p class="text-secondary mb-1">Department of Information Systems</p>
+                                <p class="text-secondary mb-0"><i class="bi bi-calendar-check me-1"></i>Expected graduation: 2028</p>
+                            </div>
+                            <span class="badge rounded-pill text-bg-primary fs-6">Third-year student</span>
+                        </div>
+
+                        <h4>What I am studying</h4>
+                        <ul class="mb-0">
+                            <li>Designing information systems, from planning requirements to building and testing them</li>
+                            <li>Programming and database courses, including Java, C++, and SQL / MySQL</li>
+                            <li>Web development, including Internet Programming I, where I led a team project to build an Inventory Management System</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== Skills ===== -->
+        <section id="skills" class="card border-0 shadow-sm mb-4">
+            <div class="card-body p-4 p-md-5">
+                <h2 class="section-title">Skills</h2>
+                <p class="text-secondary">The languages and tools I use to design and build software.</p>
+                <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-3">
+                    <div class="col">
+                        <div class="card h-100 border-0 border-top border-4 border-primary bg-light hover-lift">
+                            <div class="card-body">
+                                <h3 class="h5 card-title text-dark"><i class="bi bi-cup-hot me-2 text-primary"></i>Java</h3>
+                                <p class="card-text small text-secondary mb-0">Object-oriented programming: classes, inheritance, and building structured, reusable applications.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="card h-100 border-0 border-top border-4 border-primary bg-light hover-lift">
+                            <div class="card-body">
+                                <h3 class="h5 card-title text-dark"><i class="bi bi-braces me-2 text-primary"></i>C++</h3>
+                                <p class="card-text small text-secondary mb-0">Problem solving and logic building, working with data structures and efficient, fast code.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="card h-100 border-0 border-top border-4 border-primary bg-light hover-lift">
+                            <div class="card-body">
+                                <h3 class="h5 card-title text-dark"><i class="bi bi-database me-2 text-primary"></i>SQL / MySQL</h3>
+                                <p class="card-text small text-secondary mb-0">Creating tables, writing queries, joins, and managing data stored in relational databases.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="card h-100 border-0 border-top border-4 border-primary bg-light hover-lift">
+                            <div class="card-body">
+                                <h3 class="h5 card-title text-dark"><i class="bi bi-code-slash me-2 text-primary"></i>HTML / CSS</h3>
+                                <p class="card-text small text-secondary mb-0">Building clean, responsive web pages that look good on phones, tablets, and computers.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="card h-100 border-0 border-top border-4 border-primary bg-light hover-lift">
+                            <div class="card-body">
+                                <h3 class="h5 card-title text-dark"><i class="bi bi-diagram-3 me-2 text-primary"></i>Database Design</h3>
+                                <p class="card-text small text-secondary mb-0">Planning how data is organised: tables, keys, and relationships, so systems stay accurate and easy to maintain.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== Projects ===== -->
+        <section id="projects" class="card border-0 shadow-sm mb-4">
+            <div class="card-body p-4 p-md-5">
+                <h2 class="section-title">Projects</h2>
+
+                <!-- Project 1 -->
+                <div class="card project-card mb-3 hover-lift">
+                    <div class="card-body">
+                        <h3 class="h4">Library Management System</h3>
+                        <p>A web application that helps a library manage its books and keep track of who borrowed what. Staff log in, manage the book collection, and record when books are issued and returned.</p>
+
+                        <h4>What it includes</h4>
+                        <ul>
+                            <li>Secure login and logout with user sessions</li>
+                            <li>Add, edit, delete, and search books by title, author, ISBN, or category</li>
+                            <li>Issue books to borrowers with a due date, and mark them as returned</li>
+                            <li>Borrowing records with search, stored in a MySQL database</li>
+                        </ul>
+
+                        <h4>Technologies used</h4>
+                        <div class="d-flex flex-wrap gap-2 mb-2">
+                            <span class="badge rounded-pill text-bg-primary">Java</span>
+                            <span class="badge rounded-pill text-bg-primary">JSP</span>
+                            <span class="badge rounded-pill text-bg-primary">Servlets</span>
+                            <span class="badge rounded-pill text-bg-primary">MySQL</span>
+                            <span class="badge rounded-pill text-bg-primary">JDBC</span>
+                            <span class="badge rounded-pill text-bg-primary">Apache Tomcat</span>
+                            <span class="badge rounded-pill text-bg-primary">HTML / CSS</span>
+                        </div>
+
+                        <h4>What I learned</h4>
+                        <p>Connecting a Java web application to a MySQL database, organising code into model, DAO, and servlet layers, and handling login sessions. This project runs on a local Tomcat server with MySQL, so the full source code and database file are on GitHub.</p>
+
+                        <a class="btn btn-dark" href="https://github.com/habtie16/LibraryManagementSystem" target="_blank" rel="noopener"><i class="bi bi-github me-1"></i> View Code on GitHub</a>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="card project-card mb-3 hover-lift">
+                    <div class="card-body">
+                        <h3 class="h4">User Management System</h3>
+                        <p>A web application where users log in and administrators manage user accounts. What each person can do depends on their role, either admin or user.</p>
+
+                        <h4>What it includes</h4>
+                        <ul>
+                            <li>Login with role-based access: admins and normal users see different pages</li>
+                            <li>Admin dashboard to add, edit, delete, and search users and change their roles</li>
+                            <li>Normal users get a welcome page that shows their own account details</li>
+                            <li>Database queries written with prepared statements, with data stored in MySQL</li>
+                        </ul>
+
+                        <h4>Technologies used</h4>
+                        <div class="d-flex flex-wrap gap-2 mb-2">
+                            <span class="badge rounded-pill text-bg-primary">Java</span>
+                            <span class="badge rounded-pill text-bg-primary">JSP</span>
+                            <span class="badge rounded-pill text-bg-primary">Servlets</span>
+                            <span class="badge rounded-pill text-bg-primary">MySQL</span>
+                            <span class="badge rounded-pill text-bg-primary">JDBC</span>
+                            <span class="badge rounded-pill text-bg-primary">Apache Tomcat</span>
+                        </div>
+
+                        <h4>What I learned</h4>
+                        <p>Role-based access control, building create, read, update, and delete features with servlets, and protecting admin pages from normal users. This project runs on a local Tomcat server with MySQL, so the full source code and database file are on GitHub.</p>
+
+                        <a class="btn btn-dark" href="https://github.com/habtie16/UserManagementSystem" target="_blank" rel="noopener"><i class="bi bi-github me-1"></i> View Code on GitHub</a>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="card project-card hover-lift">
+                    <div class="card-body">
+                        <h3 class="h4">Portfolio Website</h3>
+                        <p>A personal website that introduces who I am, shows my skills, and lets visitors contact me. I designed, wrote, and published it myself.</p>
+
+                        <h4>What it includes</h4>
+                        <ul>
+                            <li>About section with my photo, a short introduction, and my CV</li>
+                            <li>Skills section explaining each technology I use</li>
+                            <li>Contact form that sends messages straight to my email</li>
+                            <li>Responsive design built with the Bootstrap framework, working on phones, tablets, and computers</li>
+                        </ul>
+
+                        <h4>Technologies used</h4>
+                        <div class="d-flex flex-wrap gap-2 mb-2">
+                            <span class="badge rounded-pill text-bg-primary">HTML</span>
+                            <span class="badge rounded-pill text-bg-primary">CSS</span>
+                            <span class="badge rounded-pill text-bg-primary">Bootstrap</span>
+                            <span class="badge rounded-pill text-bg-primary">GitHub</span>
+                            <span class="badge rounded-pill text-bg-primary">GitHub Pages</span>
+                        </div>
+
+                        <h4>What I learned</h4>
+                        <p>Structuring a web page, using the Bootstrap framework for a responsive layout, styling it with CSS, and publishing a website online using GitHub Pages.</p>
+
+                        <a class="btn btn-dark" href="https://github.com/habtie16/HabtamuPortfolio" target="_blank" rel="noopener"><i class="bi bi-github me-1"></i> View Code on GitHub</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== Contact ===== -->
+        <section id="contact" class="mb-4">
+            <div class="card border-0 shadow-sm text-light" data-bs-theme="dark">
+                <div class="card-body p-4 p-md-5">
+                    <h2 class="section-title text-info border-info">Contact</h2>
+                    <p>Feel free to reach out. Send me a message below!</p>
+
+                    <div id="sent-note" class="alert alert-success" role="alert" hidden>
+                        Thank you! Your message was sent. I will reply soon.
+                    </div>
+
+                    <form action="https://formsubmit.co/hhhabtiehhabtie@gmail.com" method="POST">
+                        <input type="hidden" name="_subject" value="New message from my portfolio website">
+                        <input type="hidden" name="_next" value="https://habtie16.github.io/HabtamuPortfolio/?sent=1#contact">
+                        <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+
+                        <div class="mb-3">
+                            <label for="name" class="form-label fw-semibold">Your Name</label>
+                            <input type="text" class="form-control form-control-lg" id="name" name="name" placeholder="Enter your name" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="email" class="form-label fw-semibold">Your Email</label>
+                            <input type="email" class="form-control form-control-lg" id="email" name="email" placeholder="Enter your email" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="message" class="form-label fw-semibold">Your Message</label>
+                            <textarea class="form-control form-control-lg" id="message" name="message" rows="5" placeholder="Write your message" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-lg w-100"><i class="bi bi-send me-1"></i> Send Message</button>
+                    </form>
+
+                    <hr class="my-4">
+                    <div class="d-flex flex-wrap gap-2">
+                        <a class="btn btn-outline-light" href="mailto:hhhabtiehhabtie@gmail.com"><i class="bi bi-envelope me-1"></i> Email Me</a>
+                        <a class="btn btn-outline-light" href="https://github.com/habtie16" target="_blank" rel="noopener"><i class="bi bi-github me-1"></i> GitHub</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="text-center text-secondary py-4">
+        <p class="mb-0">&copy; 2026 Habtamu. All rights reserved.</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        if (window.location.search.indexOf("sent=1") !== -1) {
+            document.getElementById("sent-note").hidden = false;
+        }
+    </script>
+</body>
+</html>
